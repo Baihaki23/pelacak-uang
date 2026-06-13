@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Pelacak Uang</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>
+            <i class="fa-solid fa-wallet"></i>
+            Pelacak Uang
+        </h1>
+
+        <div class="dashboard">
+
+            <div class="card saldo">
+
+                <h3>
+                    <i class="fa-solid fa-wallet"></i>
+                    Saldo Saat Ini
+                </h3>
+
+                <h2 id="saldo">
+                    Rp 0
+                </h2>
+
+            </div>
+
+            <div class="card pemasukan">
+
+                <h3>
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+                    Total Pemasukan
+                </h3>
+
+                <h2 id="totalMasuk">
+                    Rp 0
+                </h2>
+
+            </div>
+
+            <div class="card pengeluaran">
+
+                <h3>
+                    <i class="fa-solid fa-arrow-trend-down"></i>
+                    Total Pengeluaran
+                </h3>
+
+                <h2 id="totalKeluar">
+                    Rp 0
+                </h2>
+
+            </div>
+
+            <div class="card target">
+
+                <h3>
+                    <i class="fa-solid fa-bullseye"></i>
+                    Target
+                </h3>
+
+                <select id="jenisTarget">
+
+                    <   option value="harian">
+                        Harian
+                    </option>
+
+                    <option value="mingguan">
+                        Mingguan
+                    </option>
+
+                    <option value="bulanan">
+                        Bulanan
+                    </option>
+
+                </select>
+
+                <input
+                    type="number"
+                    id="targetInput"
+                    placeholder="Masukkan target">
+
+                <button id="simpanTarget">
+                    Simpan Target
+                </button>
+
+                <div class="target-info">
+
+                    <div>
+                        <span>Target</span>
+                        <h4 id="targetNominal">
+                            Rp 0
+                        </h4>
+                    </div>
+
+                    <div>
+                        <span>Tercapai</span>
+                        <h4 id="tercapaiNominal">
+                            Rp 0
+                        </h4>
+                    </div>
+
+                </div>
+
+                <p id="persenTarget">
+                    0%
+                </p>
+
+                <div class="progress-bar">
+
+                    <div
+                    id="progressFill"
+                    class="progress-fill">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <form id="formTransaksi">
+
+            <input
+                type="date"
+                id="tanggal"
+                required>
+
+            <input
+                type="text"
+                id="keterangan"
+                placeholder="Keterangan"
+                required>
+
+            <select id="jenis">
+
+                <option value="Masuk">
+                    Pemasukan
+                </option>
+
+                <option value="Keluar">
+                    Pengeluaran
+                </option>
+
+            </select>
+
+            <input
+                type="number"
+                id="nominal"
+                placeholder="Nominal"
+                required>
+
+            <button type="submit">
+                Simpan
+            </button>
+
+        </form>
+
+        <div class="filter-container">
+
+        <h2>Daftar Transaksi</h2>
+
+        <select id="filter">
+
+            <option value="semua">
+                Semua Data
+            </option>
+
+            <option value="hari">
+                Hari Ini
+            </option>
+
+            <option value="minggu">
+                Minggu Ini
+            </option>
+
+            <option value="bulan">
+                Bulan Ini
+            </option>
+
+        </select>
+
+    </div>
+
+        <div id="listTransaksi"></div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,279 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f5f7fb;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.dashboard{
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:15px;
+
+    margin-bottom:25px;
+}
+
+.card{
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.saldo{
+    border-left:6px solid #2563eb;
+}
+
+.pemasukan{
+    border-left:6px solid #16a34a;
+}
+
+.pengeluaran{
+    border-left:6px solid #dc2626;
+}
+
+form{
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 3px 10px rgba(0,0,0,0.1);
+
+    display:flex;
+    flex-direction:column;
+
+    gap:10px;
+}
+
+input,
+select,
+button{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+#listTransaksi{
+    margin-top:20px;
+}
+
+.transaksi{
+
+    background:white;
+
+    padding:15px;
+
+    margin-bottom:10px;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:
+    0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+.hapus-btn{
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 10px;
+
+    border-radius:8px;
+
+    margin-left:10px;
+
+    cursor:pointer;
+
+}
+
+.hapus-btn:hover{
+
+    opacity:0.8;
+
+}
+
+.filter-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+}
+
+#filter{
+
+    width:200px;
+
+}
+
+.target{
+    border-left:6px solid #f59e0b;
+    grid-column: 1 / -1;
+}
+
+.target-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:15px;
+
+    margin-bottom:15px;
+
+}
+
+.target-info span{
+
+    font-size:12px;
+
+    color:#666;
+
+}
+
+.target-info h4{
+
+    margin-top:5px;
+
+    font-size:18px;
+
+}
+
+.progress-fill{
+
+    width:0%;
+
+    height:100%;
+
+    background:#22c55e;
+
+    transition:0.5s;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:20px;
+
+    background:#e5e7eb;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-top:10px;
+
+}
+
+@media (max-width: 768px){
+
+    .container{
+        width:95%;
+        padding:10px;
+    }
+
+    .dashboard{
+        grid-template-columns:1fr;
+    }
+
+    .target-info{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .target-form{
+        flex-direction:column;
+    }
+
+    .target-form button{
+        width:100%;
+    }
+
+    .transaksi{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .card{
+        padding:15px;
+    }
+
+    h1{
+        font-size:28px;
+        text-align:center;
+    }
+
+}
+
+input,
+select,
+button{
+
+    width:100%;
+
+    box-sizing:border-box;
+
+}
